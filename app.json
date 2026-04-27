@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "FinClear",
+    "slug": "finclear",
+    "version": "1.0.0",
+    "scheme": "finclear",
+    "web": { "bundler": "metro" },
+    "plugins": ["expo-router"]
+  }
+}
